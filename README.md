@@ -175,7 +175,7 @@ class Muthuraj:
 
 | Degree | Institution | Year | Score |
 |:------:|:-----------:|:----:|:-----:|
-| **B.Tech** | AAA College of Engineering & Technology, Sivakasi | 2024 – 2028 | GPA: 7.9 |
+| **B.Tech** | AAA College of Engineering & Technology, Sivakasi | 2024 – 2028 | GPA: 8.2 |
 
 </div>
 
